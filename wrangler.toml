@@ -14,9 +14,26 @@ binding = "FLUX_CF_KV"
 id = "29917e9c5b984ad9bd301e2c19d0f0bf"
 # ...
 
-[observability.logs]
+
+
+# ...
+[observability]
 enabled = false
+head_sampling_rate = 1
+redact_query_string = false
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
 invocation_logs = true
+persist = true
 
 [observability.traces]
-enabled = false
+enabled = true
+head_sampling_rate = 1
+persist = true
+
+[observability.issues]
+enabled = true
+# ...
+

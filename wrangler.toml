@@ -13,3 +13,10 @@ FLUX_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 binding = "FLUX_CF_KV"
 id = "29917e9c5b984ad9bd301e2c19d0f0bf"
 # ...
+
+[observability.logs]
+enabled = false
+invocation_logs = true
+
+[observability.traces]
+enabled = false

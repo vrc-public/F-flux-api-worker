@@ -7,3 +7,9 @@ compatibility_date = "2026-12-24"
 CF_ACCOUNT_ID = "a08df885ac68e67c3c20899515b73436"
 FLUX_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 # ...
+
+# ...
+[[kv_namespaces]]
+binding = "FLUX_CF_KV"
+id = "29917e9c5b984ad9bd301e2c19d0f0bf"
+# ...

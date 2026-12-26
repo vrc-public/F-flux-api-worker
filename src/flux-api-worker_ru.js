@@ -187,7 +187,7 @@ async function handleChatCompletions(request, env, ctx) {
 
     const translatedPrompt = await getFluxPrompt(cleanedOriginalPrompt, originalSize);
     
-    const imageUrl = await generateAndStoreFluxImage(model, translatedPrompt, request.url, env, ctx, originalSize);
+    const imageUrl = await generateAndStoreFluxImage(model, translatedPrompt, request.url, env, ctx);
 
     const sizeString = `${originalSize.width}x${originalSize.height}`;
 
@@ -249,12 +249,10 @@ async function getExternalPrompt(requestBody) {
   return jsonResponse.choices[0].message.content;
 }
 
-async function generateAndStoreFluxImage(model, prompt, requestUrl, env, ctx, size) {
+async function generateAndStoreFluxImage(model, prompt, requestUrl, env, ctx) {
   const jsonBody = { 
     prompt, 
-    num_steps: CONFIG.FLUX_NUM_STEPS,
-    width: size.width,
-    height: size.height
+    steps: CONFIG.FLUX_NUM_STEPS
   };
   const response = await postRequest(model, jsonBody);
   const jsonResponse = await response.json();

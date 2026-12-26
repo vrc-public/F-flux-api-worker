@@ -1,3 +1,9 @@
 name = "f-flux-api-worker"
 main = "src/flux-api-worker_ru.js"
 compatibility_date = "2026-12-24"
+
+# ...
+[vars]
+CF_ACCOUNT_ID = "a08df885ac68e67c3c20899515b73436"
+FLUX_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+# ...

@@ -252,9 +252,7 @@ async function getExternalPrompt(requestBody) {
 async function generateAndStoreFluxImage(model, prompt, requestUrl, env, ctx, size) {
   const jsonBody = { 
     prompt, 
-    num_steps: CONFIG.FLUX_NUM_STEPS,
-    width: size.width,
-    height: size.height
+    num_steps: CONFIG.FLUX_NUM_STEPS
   };
   const response = await postRequest(model, jsonBody);
   const jsonResponse = await response.json();

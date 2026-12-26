@@ -313,6 +313,7 @@ function handleResponse(originalPrompt, translatedPrompt, size, model, imageUrl,
     const response = {
       ...commonFields,
       object: "chat.completion",
+      url: imageUrl,
       choices: [{
         index: 0,
         message: { role: "assistant", content },
